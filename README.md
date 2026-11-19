@@ -13,7 +13,7 @@ refreshes without any portal deploy.
 
 - `market.json` — the snapshot: `asOf` (session date), MASI
   (value/change/sparkline), top 5 gainers, top 5 losers, BAM key rate
-- `scripts/scrape.mjs` — the scraper (Node 20, zero dependencies)
+- `scripts/scrape.mjs` — the scraper (Node 24, zero dependencies)
 - `certs/sectigo-r36.pem` — the exchange's TLS chain is incomplete
   (leaf only); Node needs this intermediate pinned
 - `.github/workflows/update.yml` — cron `15:00 UTC` Mon–Fri (16:00
