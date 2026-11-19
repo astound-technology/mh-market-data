@@ -1,0 +1,82 @@
+{
+  "asOf": "2026-11-17",
+  "sessionStatus": "closed",
+  "source": "https://www.casablanca-bourse.com",
+  "masi": {
+    "value": 17234.7994,
+    "changePct": -0.0274224463,
+    "sparkline": [
+      17239.5269,
+      17234.7994
+    ]
+  },
+  "topGainers": [
+    {
+      "ticker": "NRJ",
+      "name": "JET ENERGY",
+      "price": 190,
+      "changePct": 10.7548819586
+    },
+    {
+      "ticker": "IBC",
+      "name": "IB MAROC.COM",
+      "price": 52.3,
+      "changePct": 9.9894847529
+    },
+    {
+      "ticker": "UMR",
+      "name": "UNIMER",
+      "price": 179,
+      "changePct": 5.9171597633
+    },
+    {
+      "ticker": "ZDJ",
+      "name": "ZELLIDJA",
+      "price": 269,
+      "changePct": 3.8209185643
+    },
+    {
+      "ticker": "WAA",
+      "name": "WAFA ASSURANCE",
+      "price": 5450,
+      "changePct": 2.8107904169
+    }
+  ],
+  "topLosers": [
+    {
+      "ticker": "JET",
+      "name": "JET CONTRACTORS",
+      "price": 1587,
+      "changePct": -3.8181818182
+    },
+    {
+      "ticker": "T2S",
+      "name": "T2S GROUP HOLDING",
+      "price": 209,
+      "changePct": -2.745463006
+    },
+    {
+      "ticker": "ADI",
+      "name": "ALLIANCES",
+      "price": 365,
+      "changePct": -2.6277177538
+    },
+    {
+      "ticker": "MOX",
+      "name": "MAGHREB OXYGENE",
+      "price": 370,
+      "changePct": -2.6059489339
+    },
+    {
+      "ticker": "FBR",
+      "name": "FENIE BROSSETTE",
+      "price": 313.1,
+      "changePct": -2.15625
+    }
+  ],
+  "bamRate": {
+    "value": 2.25,
+    "heldSince": "2026-03-25",
+    "label": "BAM key rate"
+  }
+}

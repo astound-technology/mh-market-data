@@ -1,0 +1,40 @@
+name: Update market snapshot
+
+# Daily after the Casablanca close (15:30 local = 14:30 UTC; run at 16:00
+# local for margin), Mon–Fri. Manual dispatch for backfills/testing.
+on:
+  schedule:
+    - cron: "0 15 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market-update
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Scrape Bourse de Casablanca
+        run: node scripts/scrape.mjs
+
+      - name: Commit if changed
+        run: |
+          git config user.name "market-bot"
+          git config user.email "noreply@moroccohelp.com"
+          git add market.json
+          if git diff --cached --quiet; then
+            echo "No change — snapshot already current."
+          else
+            git commit -m "chore: market snapshot $(date -u +%F)"
+            git push
+          fi
