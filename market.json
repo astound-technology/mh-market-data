@@ -1,78 +1,79 @@
 {
-  "asOf": "2026-11-19",
+  "asOf": "2026-11-20",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16997.8867,
-    "changePct": -1.3746182622,
+    "value": 16974.4362,
+    "changePct": -0.1379612679,
     "sparkline": [
       17239.5269,
       17234.7994,
-      16997.8867
+      16997.8867,
+      16974.4362
     ]
   },
   "topGainers": [
     {
+      "ticker": "WAA",
+      "name": "WAFA ASSURANCE",
+      "price": 5500,
+      "changePct": 5.6473300038
+    },
+    {
+      "ticker": "MLE",
+      "name": "MAROC LEASING",
+      "price": 368,
+      "changePct": 5.1428571429
+    },
+    {
+      "ticker": "EQD",
+      "name": "EQDOM",
+      "price": 1450,
+      "changePct": 3.5714285714
+    },
+    {
+      "ticker": "GAZ",
+      "name": "AFRIQUIA GAZ",
+      "price": 3600,
+      "changePct": 2.8277634961
+    },
+    {
       "ticker": "NRJ",
       "name": "JET ENERGY",
-      "price": 200,
-      "changePct": 5.2631578947
-    },
-    {
-      "ticker": "SNP",
-      "name": "SNEP",
-      "price": 251.95,
-      "changePct": 2.418699187
-    },
-    {
-      "ticker": "S2M",
-      "name": "S.M MONETIQUE",
-      "price": 480,
-      "changePct": 2.1276595745
-    },
-    {
-      "ticker": "NKL",
-      "name": "ENNAKL",
-      "price": 47,
-      "changePct": 1.7977041369
-    },
-    {
-      "ticker": "CDM",
-      "name": "CDM",
-      "price": 940,
-      "changePct": 1.7316017316
+      "price": 205,
+      "changePct": 2.5
     }
   ],
   "topLosers": [
     {
-      "ticker": "IBC",
-      "name": "IB MAROC.COM",
-      "price": 47.08,
-      "changePct": -9.9808795411
+      "ticker": "ZDJ",
+      "name": "ZELLIDJA",
+      "price": 241,
+      "changePct": -9.0566037736
+    },
+    {
+      "ticker": "SMI",
+      "name": "SMI",
+      "price": 4300,
+      "changePct": -6.5217391304
     },
     {
       "ticker": "MNG",
       "name": "MANAGEM",
-      "price": 1270,
-      "changePct": -7.027818448
+      "price": 1200,
+      "changePct": -5.5118110236
     },
     {
-      "ticker": "CMT",
-      "name": "MINIERE TOUISSIT",
-      "price": 3350,
-      "changePct": -4.6127562642
+      "ticker": "REB",
+      "name": "REBAB COMPANY",
+      "price": 86,
+      "changePct": -4.4444444444
     },
     {
-      "ticker": "HPS",
-      "name": "HPS",
-      "price": 525,
-      "changePct": -4.5454545455
-    },
-    {
-      "ticker": "WAA",
-      "name": "WAFA ASSURANCE",
-      "price": 5206,
-      "changePct": -4.4770642202
+      "ticker": "S2M",
+      "name": "S.M MONETIQUE",
+      "price": 461,
+      "changePct": -3.9583333333
     }
   ],
   "bamRate": {
