@@ -1,79 +1,80 @@
 {
-  "asOf": "2026-11-20",
+  "asOf": "2026-11-23",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16974.4362,
-    "changePct": -0.1379612679,
+    "value": 16882.5987,
+    "changePct": -0.54103417,
     "sparkline": [
       17239.5269,
       17234.7994,
       16997.8867,
-      16974.4362
+      16974.4362,
+      16882.5987
     ]
   },
   "topGainers": [
     {
-      "ticker": "WAA",
-      "name": "WAFA ASSURANCE",
-      "price": 5500,
-      "changePct": 5.6473300038
-    },
-    {
-      "ticker": "MLE",
-      "name": "MAROC LEASING",
-      "price": 368,
-      "changePct": 5.1428571429
-    },
-    {
-      "ticker": "EQD",
-      "name": "EQDOM",
-      "price": 1450,
-      "changePct": 3.5714285714
-    },
-    {
-      "ticker": "GAZ",
-      "name": "AFRIQUIA GAZ",
-      "price": 3600,
-      "changePct": 2.8277634961
-    },
-    {
       "ticker": "NRJ",
       "name": "JET ENERGY",
-      "price": 205,
-      "changePct": 2.5
-    }
-  ],
-  "topLosers": [
-    {
-      "ticker": "ZDJ",
-      "name": "ZELLIDJA",
-      "price": 241,
-      "changePct": -9.0566037736
+      "price": 215.8,
+      "changePct": 5.2682926829
     },
     {
-      "ticker": "SMI",
-      "name": "SMI",
-      "price": 4300,
-      "changePct": -6.5217391304
-    },
-    {
-      "ticker": "MNG",
-      "name": "MANAGEM",
-      "price": 1200,
-      "changePct": -5.5118110236
-    },
-    {
-      "ticker": "REB",
-      "name": "REBAB COMPANY",
-      "price": 86,
-      "changePct": -4.4444444444
+      "ticker": "CMT",
+      "name": "MINIERE TOUISSIT",
+      "price": 3449,
+      "changePct": 4.8328267477
     },
     {
       "ticker": "S2M",
       "name": "S.M MONETIQUE",
-      "price": 461,
-      "changePct": -3.9583333333
+      "price": 480,
+      "changePct": 4.1214750542
+    },
+    {
+      "ticker": "MNG",
+      "name": "MANAGEM",
+      "price": 1245,
+      "changePct": 3.75
+    },
+    {
+      "ticker": "LES",
+      "name": "LESIEUR CRISTAL",
+      "price": 279.95,
+      "changePct": 3.6851851852
+    }
+  ],
+  "topLosers": [
+    {
+      "ticker": "WAA",
+      "name": "WAFA ASSURANCE",
+      "price": 5070,
+      "changePct": -7.8181818182
+    },
+    {
+      "ticker": "CMG",
+      "name": "CMGP GROUP",
+      "price": 260,
+      "changePct": -4.0590405904
+    },
+    {
+      "ticker": "STR",
+      "name": "STROC INDUSTRIE",
+      "price": 149.05,
+      "changePct": -3.7144702842
+    },
+    {
+      "ticker": "VCN",
+      "name": "VICENNE",
+      "price": 304,
+      "changePct": -3.4767423401
+    },
+    {
+      "ticker": "CFG",
+      "name": "CFG BANK",
+      "price": 197,
+      "changePct": -3.431372549
     }
   ],
   "bamRate": {
