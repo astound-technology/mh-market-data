@@ -1,80 +1,81 @@
 {
-  "asOf": "2026-11-23",
+  "asOf": "2026-11-24",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16882.5987,
-    "changePct": -0.54103417,
+    "value": 16764.8174,
+    "changePct": -0.6976491125,
     "sparkline": [
       17239.5269,
       17234.7994,
       16997.8867,
       16974.4362,
-      16882.5987
+      16882.5987,
+      16764.8174
     ]
   },
   "topGainers": [
     {
-      "ticker": "NRJ",
-      "name": "JET ENERGY",
-      "price": 215.8,
-      "changePct": 5.2682926829
+      "ticker": "BCI",
+      "name": "BMCI",
+      "price": 569,
+      "changePct": 4.9815498155
     },
     {
-      "ticker": "CMT",
-      "name": "MINIERE TOUISSIT",
-      "price": 3449,
-      "changePct": 4.8328267477
+      "ticker": "IBC",
+      "name": "IB MAROC.COM",
+      "price": 50,
+      "changePct": 4.1666666667
     },
     {
-      "ticker": "S2M",
-      "name": "S.M MONETIQUE",
-      "price": 480,
-      "changePct": 4.1214750542
+      "ticker": "LBV",
+      "name": "LABEL VIE",
+      "price": 3800,
+      "changePct": 3.2608695652
     },
     {
-      "ticker": "MNG",
-      "name": "MANAGEM",
-      "price": 1245,
-      "changePct": 3.75
+      "ticker": "WAA",
+      "name": "WAFA ASSURANCE",
+      "price": 5222,
+      "changePct": 2.9980276134
     },
     {
-      "ticker": "LES",
-      "name": "LESIEUR CRISTAL",
-      "price": 279.95,
-      "changePct": 3.6851851852
+      "ticker": "DWY",
+      "name": "DISWAY",
+      "price": 750,
+      "changePct": 2.1798365123
     }
   ],
   "topLosers": [
     {
-      "ticker": "WAA",
-      "name": "WAFA ASSURANCE",
-      "price": 5070,
-      "changePct": -7.8181818182
+      "ticker": "LHM",
+      "name": "HOLCIM MAROC",
+      "price": 1603,
+      "changePct": -4.5833333333
     },
     {
-      "ticker": "CMG",
-      "name": "CMGP GROUP",
-      "price": 260,
-      "changePct": -4.0590405904
+      "ticker": "MNG",
+      "name": "MANAGEM",
+      "price": 1191,
+      "changePct": -4.3373493976
     },
     {
-      "ticker": "STR",
-      "name": "STROC INDUSTRIE",
-      "price": 149.05,
-      "changePct": -3.7144702842
+      "ticker": "CMT",
+      "name": "MINIERE TOUISSIT",
+      "price": 3300,
+      "changePct": -4.3200927805
     },
     {
-      "ticker": "VCN",
-      "name": "VICENNE",
-      "price": 304,
-      "changePct": -3.4767423401
+      "ticker": "S2M",
+      "name": "S.M MONETIQUE",
+      "price": 464.05,
+      "changePct": -3.3229166667
     },
     {
-      "ticker": "CFG",
-      "name": "CFG BANK",
-      "price": 197,
-      "changePct": -3.431372549
+      "ticker": "ALM",
+      "name": "ALUMINIUM DU MAROC",
+      "price": 1830,
+      "changePct": -3.0720338983
     }
   ],
   "bamRate": {
