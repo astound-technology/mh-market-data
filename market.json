@@ -1,81 +1,82 @@
 {
-  "asOf": "2026-11-24",
+  "asOf": "2026-11-25",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16764.8174,
-    "changePct": -0.6976491125,
+    "value": 16571.3179,
+    "changePct": -1.1541998662,
     "sparkline": [
       17239.5269,
       17234.7994,
       16997.8867,
       16974.4362,
       16882.5987,
-      16764.8174
+      16764.8174,
+      16571.3179
     ]
   },
   "topGainers": [
     {
-      "ticker": "BCI",
-      "name": "BMCI",
-      "price": 569,
-      "changePct": 4.9815498155
+      "ticker": "MDP",
+      "name": "MED PAPER",
+      "price": 21.7,
+      "changePct": 3.8277511962
     },
     {
-      "ticker": "IBC",
-      "name": "IB MAROC.COM",
-      "price": 50,
-      "changePct": 4.1666666667
+      "ticker": "DYT",
+      "name": "DISTY TECHNOLOGIES",
+      "price": 348,
+      "changePct": 2.8672775643
     },
     {
-      "ticker": "LBV",
-      "name": "LABEL VIE",
-      "price": 3800,
-      "changePct": 3.2608695652
+      "ticker": "SID",
+      "name": "SONASID",
+      "price": 1825,
+      "changePct": 2.8169014085
     },
     {
-      "ticker": "WAA",
-      "name": "WAFA ASSURANCE",
-      "price": 5222,
-      "changePct": 2.9980276134
+      "ticker": "REB",
+      "name": "REBAB COMPANY",
+      "price": 88.01,
+      "changePct": 2.3372093023
     },
     {
-      "ticker": "DWY",
-      "name": "DISWAY",
-      "price": 750,
-      "changePct": 2.1798365123
+      "ticker": "MIC",
+      "name": "MICRODATA",
+      "price": 780,
+      "changePct": 1.9607843137
     }
   ],
   "topLosers": [
     {
-      "ticker": "LHM",
-      "name": "HOLCIM MAROC",
-      "price": 1603,
-      "changePct": -4.5833333333
+      "ticker": "LPH",
+      "name": "LAPROPHAN",
+      "price": 300,
+      "changePct": -12.0234604106
     },
     {
-      "ticker": "MNG",
-      "name": "MANAGEM",
-      "price": 1191,
-      "changePct": -4.3373493976
+      "ticker": "SMI",
+      "name": "SMI",
+      "price": 3852,
+      "changePct": -9.9789670484
     },
     {
       "ticker": "CMT",
       "name": "MINIERE TOUISSIT",
-      "price": 3300,
-      "changePct": -4.3200927805
+      "price": 3037,
+      "changePct": -7.9696969697
     },
     {
-      "ticker": "S2M",
-      "name": "S.M MONETIQUE",
-      "price": 464.05,
-      "changePct": -3.3229166667
+      "ticker": "LES",
+      "name": "LESIEUR CRISTAL",
+      "price": 266.1,
+      "changePct": -4.8283261803
     },
     {
-      "ticker": "ALM",
-      "name": "ALUMINIUM DU MAROC",
-      "price": 1830,
-      "changePct": -3.0720338983
+      "ticker": "NRJ",
+      "name": "JET ENERGY",
+      "price": 202.1,
+      "changePct": -4.2180094787
     }
   ],
   "bamRate": {
