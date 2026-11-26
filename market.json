@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-11-25",
+  "asOf": "2026-11-26",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16571.3179,
-    "changePct": -1.1541998662,
+    "value": 16570.5203,
+    "changePct": -0.0048131356,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -12,71 +12,72 @@
       16974.4362,
       16882.5987,
       16764.8174,
-      16571.3179
+      16571.3179,
+      16570.5203
     ]
   },
   "topGainers": [
     {
-      "ticker": "MDP",
-      "name": "MED PAPER",
-      "price": 21.7,
-      "changePct": 3.8277511962
+      "ticker": "NEJ",
+      "name": "AUTO NEJMA",
+      "price": 6041,
+      "changePct": 5.9824561404
     },
     {
-      "ticker": "DYT",
-      "name": "DISTY TECHNOLOGIES",
-      "price": 348,
-      "changePct": 2.8672775643
+      "ticker": "MSA",
+      "name": "SODEP MARSA MAROC",
+      "price": 779.9,
+      "changePct": 3.572377158
     },
-    {
-      "ticker": "SID",
-      "name": "SONASID",
-      "price": 1825,
-      "changePct": 2.8169014085
-    },
-    {
-      "ticker": "REB",
-      "name": "REBAB COMPANY",
-      "price": 88.01,
-      "changePct": 2.3372093023
-    },
-    {
-      "ticker": "MIC",
-      "name": "MICRODATA",
-      "price": 780,
-      "changePct": 1.9607843137
-    }
-  ],
-  "topLosers": [
     {
       "ticker": "LPH",
       "name": "LAPROPHAN",
-      "price": 300,
-      "changePct": -12.0234604106
-    },
-    {
-      "ticker": "SMI",
-      "name": "SMI",
-      "price": 3852,
-      "changePct": -9.9789670484
+      "price": 310,
+      "changePct": 3.3333333333
     },
     {
       "ticker": "CMT",
       "name": "MINIERE TOUISSIT",
-      "price": 3037,
-      "changePct": -7.9696969697
+      "price": 3130,
+      "changePct": 3.0622324662
     },
     {
-      "ticker": "LES",
-      "name": "LESIEUR CRISTAL",
-      "price": 266.1,
-      "changePct": -4.8283261803
+      "ticker": "SBM",
+      "name": "SOCIETE DES BOISSONS DU MAROC",
+      "price": 1968,
+      "changePct": 2.9827315542
+    }
+  ],
+  "topLosers": [
+    {
+      "ticker": "BCI",
+      "name": "BMCI",
+      "price": 548.9,
+      "changePct": -3.532513181
     },
     {
-      "ticker": "NRJ",
-      "name": "JET ENERGY",
-      "price": 202.1,
-      "changePct": -4.2180094787
+      "ticker": "MNG",
+      "name": "MANAGEM",
+      "price": 1151,
+      "changePct": -3.1959629941
+    },
+    {
+      "ticker": "DYT",
+      "name": "DISTY TECHNOLOGIES",
+      "price": 338.5,
+      "changePct": -2.7298850575
+    },
+    {
+      "ticker": "COL",
+      "name": "COLORADO",
+      "price": 72,
+      "changePct": -2.7027027027
+    },
+    {
+      "ticker": "AFM",
+      "name": "AFMA",
+      "price": 1240,
+      "changePct": -2.3622047244
     }
   ],
   "bamRate": {
