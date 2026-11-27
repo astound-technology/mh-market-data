@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-11-26",
+  "asOf": "2026-11-27",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16570.5203,
-    "changePct": -0.0048131356,
+    "value": 16634.2915,
+    "changePct": 0.3848473002,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -13,71 +13,72 @@
       16882.5987,
       16764.8174,
       16571.3179,
-      16570.5203
+      16570.5203,
+      16634.2915
     ]
   },
   "topGainers": [
     {
-      "ticker": "NEJ",
-      "name": "AUTO NEJMA",
-      "price": 6041,
-      "changePct": 5.9824561404
+      "ticker": "WAA",
+      "name": "WAFA ASSURANCE",
+      "price": 5600,
+      "changePct": 7.2386058981
     },
     {
-      "ticker": "MSA",
-      "name": "SODEP MARSA MAROC",
-      "price": 779.9,
-      "changePct": 3.572377158
+      "ticker": "NRJ",
+      "name": "JET ENERGY",
+      "price": 214.9,
+      "changePct": 6.3334982682
     },
     {
-      "ticker": "LPH",
-      "name": "LAPROPHAN",
-      "price": 310,
-      "changePct": 3.3333333333
+      "ticker": "EQD",
+      "name": "EQDOM",
+      "price": 1490,
+      "changePct": 2.7586206897
     },
     {
-      "ticker": "CMT",
-      "name": "MINIERE TOUISSIT",
-      "price": 3130,
-      "changePct": 3.0622324662
+      "ticker": "CDM",
+      "name": "CDM",
+      "price": 925,
+      "changePct": 2.6523138386
     },
     {
-      "ticker": "SBM",
-      "name": "SOCIETE DES BOISSONS DU MAROC",
-      "price": 1968,
-      "changePct": 2.9827315542
+      "ticker": "AKT",
+      "name": "AKDITAL",
+      "price": 1065,
+      "changePct": 2.5024061598
     }
   ],
   "topLosers": [
     {
-      "ticker": "BCI",
-      "name": "BMCI",
-      "price": 548.9,
-      "changePct": -3.532513181
+      "ticker": "JET",
+      "name": "JET CONTRACTORS",
+      "price": 1450,
+      "changePct": -4.6679815911
     },
     {
-      "ticker": "MNG",
-      "name": "MANAGEM",
-      "price": 1151,
-      "changePct": -3.1959629941
+      "ticker": "DHO",
+      "name": "DELTA HOLDING ",
+      "price": 45.35,
+      "changePct": -3.0982905983
     },
     {
-      "ticker": "DYT",
-      "name": "DISTY TECHNOLOGIES",
-      "price": 338.5,
-      "changePct": -2.7298850575
+      "ticker": "ADI",
+      "name": "ALLIANCES",
+      "price": 330,
+      "changePct": -2.9411764706
     },
     {
-      "ticker": "COL",
-      "name": "COLORADO",
-      "price": 72,
-      "changePct": -2.7027027027
+      "ticker": "CIH",
+      "name": "CIH",
+      "price": 305,
+      "changePct": -2.2435897436
     },
     {
-      "ticker": "AFM",
-      "name": "AFMA",
-      "price": 1240,
-      "changePct": -2.3622047244
+      "ticker": "T2S",
+      "name": "T2S GROUP HOLDING",
+      "price": 198,
+      "changePct": -2.0771513353
     }
   ],
   "bamRate": {
