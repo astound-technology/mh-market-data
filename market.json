@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-30",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16634.2915,
-    "changePct": 0.3848473002,
+    "value": 16751.8009,
+    "changePct": 0.7064286447,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -14,71 +14,72 @@
       16764.8174,
       16571.3179,
       16570.5203,
-      16634.2915
+      16634.2915,
+      16751.8009
     ]
   },
   "topGainers": [
     {
-      "ticker": "WAA",
-      "name": "WAFA ASSURANCE",
-      "price": 5600,
-      "changePct": 7.2386058981
+      "ticker": "BCI",
+      "name": "BMCI",
+      "price": 604.8,
+      "changePct": 9.9836333879
     },
     {
-      "ticker": "NRJ",
-      "name": "JET ENERGY",
-      "price": 214.9,
-      "changePct": 6.3334982682
+      "ticker": "INV",
+      "name": "INVOLYS",
+      "price": 115.95,
+      "changePct": 5.1223934723
     },
     {
-      "ticker": "EQD",
-      "name": "EQDOM",
-      "price": 1490,
-      "changePct": 2.7586206897
-    },
-    {
-      "ticker": "CDM",
-      "name": "CDM",
-      "price": 925,
-      "changePct": 2.6523138386
-    },
-    {
-      "ticker": "AKT",
-      "name": "AKDITAL",
-      "price": 1065,
-      "changePct": 2.5024061598
-    }
-  ],
-  "topLosers": [
-    {
-      "ticker": "JET",
-      "name": "JET CONTRACTORS",
-      "price": 1450,
-      "changePct": -4.6679815911
-    },
-    {
-      "ticker": "DHO",
-      "name": "DELTA HOLDING ",
-      "price": 45.35,
-      "changePct": -3.0982905983
-    },
-    {
-      "ticker": "ADI",
-      "name": "ALLIANCES",
-      "price": 330,
-      "changePct": -2.9411764706
+      "ticker": "UMR",
+      "name": "UNIMER",
+      "price": 188,
+      "changePct": 5.0279329609
     },
     {
       "ticker": "CIH",
       "name": "CIH",
-      "price": 305,
-      "changePct": -2.2435897436
+      "price": 317.9,
+      "changePct": 4.2295081967
     },
     {
-      "ticker": "T2S",
-      "name": "T2S GROUP HOLDING",
-      "price": 198,
-      "changePct": -2.0771513353
+      "ticker": "ATL",
+      "name": "ATLANTASANAD",
+      "price": 119.3,
+      "changePct": 3.7391304348
+    }
+  ],
+  "topLosers": [
+    {
+      "ticker": "SMI",
+      "name": "SMI",
+      "price": 3691,
+      "changePct": -2.8684210526
+    },
+    {
+      "ticker": "LBV",
+      "name": "LABEL VIE",
+      "price": 3700,
+      "changePct": -2.3489047242
+    },
+    {
+      "ticker": "RIS",
+      "name": "RISMA",
+      "price": 298,
+      "changePct": -2.2950819672
+    },
+    {
+      "ticker": "NRJ",
+      "name": "JET ENERGY",
+      "price": 210,
+      "changePct": -2.2801302932
+    },
+    {
+      "ticker": "TGC",
+      "name": "TGCC              ",
+      "price": 624,
+      "changePct": -1.7322834646
     }
   ],
   "bamRate": {
