@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16648.9628,
-    "changePct": 0.3123916453,
+    "value": 16735.8768,
+    "changePct": 0.522038526,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -17,71 +17,72 @@
       16634.2915,
       16751.8009,
       16612.0162,
-      16648.9628
+      16648.9628,
+      16735.8768
     ]
   },
   "topGainers": [
     {
-      "ticker": "MNG",
-      "name": "MANAGEM",
-      "price": 1229,
-      "changePct": 5.1325919589
+      "ticker": "SAH",
+      "name": "SANLAM MAROC",
+      "price": 3492,
+      "changePct": 9.9842519685
     },
     {
-      "ticker": "CMT",
-      "name": "MINIERE TOUISSIT",
-      "price": 3400,
-      "changePct": 4.6153846154
+      "ticker": "GAZ",
+      "name": "AFRIQUIA GAZ",
+      "price": 3835,
+      "changePct": 9.540131391
     },
     {
-      "ticker": "SMI",
-      "name": "SMI",
-      "price": 3739,
-      "changePct": 4.41217537
+      "ticker": "OUL",
+      "name": "OULMES",
+      "price": 1126,
+      "changePct": 5.9266227658
     },
     {
-      "ticker": "LES",
-      "name": "LESIEUR CRISTAL",
-      "price": 267.5,
-      "changePct": 4.0856031128
-    },
-    {
-      "ticker": "SBM",
-      "name": "SOCIETE DES BOISSONS DU MAROC",
-      "price": 1989,
-      "changePct": 3.59375
-    }
-  ],
-  "topLosers": [
-    {
-      "ticker": "VCN",
-      "name": "VICENNE",
-      "price": 291.6,
-      "changePct": -4.0789473684
-    },
-    {
-      "ticker": "SNP",
-      "name": "SNEP",
-      "price": 237.5,
-      "changePct": -3.8461538462
-    },
-    {
-      "ticker": "MDP",
-      "name": "MED PAPER",
-      "price": 20.85,
-      "changePct": -3.8284132841
-    },
-    {
-      "ticker": "T2S",
-      "name": "T2S GROUP HOLDING",
-      "price": 194.1,
-      "changePct": -3.3366533865
+      "ticker": "S2M",
+      "name": "S.M MONETIQUE",
+      "price": 467,
+      "changePct": 4.9438202247
     },
     {
       "ticker": "JET",
       "name": "JET CONTRACTORS",
-      "price": 1380,
-      "changePct": -2.8169014085
+      "price": 1430,
+      "changePct": 3.6231884058
+    }
+  ],
+  "topLosers": [
+    {
+      "ticker": "PRO",
+      "name": "PROMOPHARM",
+      "price": 1337,
+      "changePct": -5.9774964838
+    },
+    {
+      "ticker": "ZDJ",
+      "name": "ZELLIDJA",
+      "price": 250,
+      "changePct": -5.6603773585
+    },
+    {
+      "ticker": "SMI",
+      "name": "SMI",
+      "price": 3600,
+      "changePct": -3.7175715432
+    },
+    {
+      "ticker": "LHM",
+      "name": "HOLCIM MAROC",
+      "price": 1605,
+      "changePct": -2.3128423615
+    },
+    {
+      "ticker": "SBM",
+      "name": "SOCIETE DES BOISSONS DU MAROC",
+      "price": 1956,
+      "changePct": -1.6591251885
     }
   ],
   "bamRate": {
