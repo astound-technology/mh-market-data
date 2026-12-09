@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16647.1387,
-    "changePct": -0.530226776,
+    "value": 16606.1759,
+    "changePct": -0.2460651091,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -19,71 +19,72 @@
       16612.0162,
       16648.9628,
       16735.8768,
-      16647.1387
+      16647.1387,
+      16606.1759
     ]
   },
   "topGainers": [
     {
-      "ticker": "ZDJ",
-      "name": "ZELLIDJA",
-      "price": 265,
-      "changePct": 6
-    },
-    {
-      "ticker": "MLE",
-      "name": "MAROC LEASING",
-      "price": 376,
-      "changePct": 5.9154929577
-    },
-    {
-      "ticker": "CMT",
-      "name": "MINIERE TOUISSIT",
-      "price": 3598,
-      "changePct": 2.8
-    },
-    {
-      "ticker": "CRS",
-      "name": "CARTIER SAADA",
-      "price": 18.85,
-      "changePct": 1.8918918919
-    },
-    {
-      "ticker": "SRM",
-      "name": "REALISATIONS MECANIQUES",
-      "price": 437.9,
-      "changePct": 1.6245068461
-    }
-  ],
-  "topLosers": [
-    {
       "ticker": "IBC",
       "name": "IB MAROC.COM",
-      "price": 45.02,
-      "changePct": -8.1224489796
-    },
-    {
-      "ticker": "OUL",
-      "name": "OULMES",
-      "price": 1060,
-      "changePct": -5.8614564831
-    },
-    {
-      "ticker": "SOT",
-      "name": "SOTHEMA",
-      "price": 305,
-      "changePct": -3.1746031746
+      "price": 48,
+      "changePct": 6.6192803199
     },
     {
       "ticker": "SBM",
       "name": "SOCIETE DES BOISSONS DU MAROC",
-      "price": 1900,
-      "changePct": -2.8629856851
+      "price": 1979,
+      "changePct": 4.1578947368
     },
     {
-      "ticker": "SMI",
-      "name": "SMI",
-      "price": 3500,
-      "changePct": -2.7777777778
+      "ticker": "EQD",
+      "name": "EQDOM",
+      "price": 1470,
+      "changePct": 3.5211267606
+    },
+    {
+      "ticker": "ATH",
+      "name": "AUTO HALL",
+      "price": 58.9,
+      "changePct": 3.3333333333
+    },
+    {
+      "ticker": "TQM",
+      "name": "TAQA MOROCCO",
+      "price": 1587,
+      "changePct": 3.0519480519
+    }
+  ],
+  "topLosers": [
+    {
+      "ticker": "ZDJ",
+      "name": "ZELLIDJA",
+      "price": 252.05,
+      "changePct": -4.8867924528
+    },
+    {
+      "ticker": "UMR",
+      "name": "UNIMER",
+      "price": 180,
+      "changePct": -4.2553191489
+    },
+    {
+      "ticker": "GAZ",
+      "name": "AFRIQUIA GAZ",
+      "price": 3680,
+      "changePct": -4.0417209909
+    },
+    {
+      "ticker": "WAA",
+      "name": "WAFA ASSURANCE",
+      "price": 5405,
+      "changePct": -3.4821428571
+    },
+    {
+      "ticker": "S2M",
+      "name": "S.M MONETIQUE",
+      "price": 451,
+      "changePct": -3.0107526882
     }
   ],
   "bamRate": {
