@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16606.1759,
-    "changePct": -0.2460651091,
+    "value": 16683.9453,
+    "changePct": 0.4683161281,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -20,71 +20,72 @@
       16648.9628,
       16735.8768,
       16647.1387,
-      16606.1759
+      16606.1759,
+      16683.9453
     ]
   },
   "topGainers": [
     {
-      "ticker": "IBC",
-      "name": "IB MAROC.COM",
-      "price": 48,
-      "changePct": 6.6192803199
+      "ticker": "INV",
+      "name": "INVOLYS",
+      "price": 115.9,
+      "changePct": 8.8262910798
     },
     {
-      "ticker": "SBM",
-      "name": "SOCIETE DES BOISSONS DU MAROC",
-      "price": 1979,
-      "changePct": 4.1578947368
-    },
-    {
-      "ticker": "EQD",
-      "name": "EQDOM",
-      "price": 1470,
-      "changePct": 3.5211267606
-    },
-    {
-      "ticker": "ATH",
-      "name": "AUTO HALL",
-      "price": 58.9,
-      "changePct": 3.3333333333
-    },
-    {
-      "ticker": "TQM",
-      "name": "TAQA MOROCCO",
-      "price": 1587,
-      "changePct": 3.0519480519
-    }
-  ],
-  "topLosers": [
-    {
-      "ticker": "ZDJ",
-      "name": "ZELLIDJA",
-      "price": 252.05,
-      "changePct": -4.8867924528
+      "ticker": "CMT",
+      "name": "MINIERE TOUISSIT",
+      "price": 3800,
+      "changePct": 6.4425770308
     },
     {
       "ticker": "UMR",
       "name": "UNIMER",
-      "price": 180,
-      "changePct": -4.2553191489
+      "price": 187.5,
+      "changePct": 4.1666666667
     },
     {
-      "ticker": "GAZ",
-      "name": "AFRIQUIA GAZ",
-      "price": 3680,
-      "changePct": -4.0417209909
+      "ticker": "MNG",
+      "name": "MANAGEM",
+      "price": 1265,
+      "changePct": 4.1152263374
     },
+    {
+      "ticker": "ADH",
+      "name": "DOUJA PROM ADDOHA",
+      "price": 38.5,
+      "changePct": 3.1618435155
+    }
+  ],
+  "topLosers": [
     {
       "ticker": "WAA",
       "name": "WAFA ASSURANCE",
-      "price": 5405,
-      "changePct": -3.4821428571
+      "price": 5100,
+      "changePct": -5.6429232192
     },
     {
-      "ticker": "S2M",
-      "name": "S.M MONETIQUE",
-      "price": 451,
-      "changePct": -3.0107526882
+      "ticker": "AGM",
+      "name": "AGMA",
+      "price": 6500,
+      "changePct": -5.523255814
+    },
+    {
+      "ticker": "MLE",
+      "name": "MAROC LEASING",
+      "price": 356,
+      "changePct": -5.3191489362
+    },
+    {
+      "ticker": "OUL",
+      "name": "OULMES",
+      "price": 1013,
+      "changePct": -4.4339622642
+    },
+    {
+      "ticker": "SNA",
+      "name": "STOKVIS NORD AFRIQUE",
+      "price": 45.01,
+      "changePct": -2.152173913
     }
   ],
   "bamRate": {
