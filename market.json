@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16683.9453,
-    "changePct": 0.4683161281,
+    "value": 16664.1246,
+    "changePct": -0.1188010368,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -21,71 +21,72 @@
       16735.8768,
       16647.1387,
       16606.1759,
-      16683.9453
+      16683.9453,
+      16664.1246
     ]
   },
   "topGainers": [
     {
-      "ticker": "INV",
-      "name": "INVOLYS",
-      "price": 115.9,
-      "changePct": 8.8262910798
+      "ticker": "PRO",
+      "name": "PROMOPHARM",
+      "price": 1415,
+      "changePct": 5.8339566193
     },
     {
-      "ticker": "CMT",
-      "name": "MINIERE TOUISSIT",
-      "price": 3800,
-      "changePct": 6.4425770308
+      "ticker": "ZDJ",
+      "name": "ZELLIDJA",
+      "price": 265.7,
+      "changePct": 5.4155921444
     },
     {
-      "ticker": "UMR",
-      "name": "UNIMER",
-      "price": 187.5,
-      "changePct": 4.1666666667
-    },
-    {
-      "ticker": "MNG",
-      "name": "MANAGEM",
-      "price": 1265,
-      "changePct": 4.1152263374
-    },
-    {
-      "ticker": "ADH",
-      "name": "DOUJA PROM ADDOHA",
-      "price": 38.5,
-      "changePct": 3.1618435155
-    }
-  ],
-  "topLosers": [
-    {
-      "ticker": "WAA",
-      "name": "WAFA ASSURANCE",
-      "price": 5100,
-      "changePct": -5.6429232192
+      "ticker": "NRJ",
+      "name": "JET ENERGY",
+      "price": 214,
+      "changePct": 4.3393466602
     },
     {
       "ticker": "AGM",
       "name": "AGMA",
-      "price": 6500,
-      "changePct": -5.523255814
+      "price": 6700,
+      "changePct": 3.0769230769
     },
     {
-      "ticker": "MLE",
-      "name": "MAROC LEASING",
-      "price": 356,
-      "changePct": -5.3191489362
+      "ticker": "HPS",
+      "name": "HPS",
+      "price": 539,
+      "changePct": 2.6666666667
+    }
+  ],
+  "topLosers": [
+    {
+      "ticker": "INV",
+      "name": "INVOLYS",
+      "price": 110.95,
+      "changePct": -4.2709232097
     },
     {
-      "ticker": "OUL",
-      "name": "OULMES",
-      "price": 1013,
-      "changePct": -4.4339622642
+      "ticker": "IBC",
+      "name": "IB MAROC.COM",
+      "price": 46.61,
+      "changePct": -2.8958333333
     },
     {
-      "ticker": "SNA",
-      "name": "STOKVIS NORD AFRIQUE",
-      "price": 45.01,
-      "changePct": -2.152173913
+      "ticker": "LES",
+      "name": "LESIEUR CRISTAL",
+      "price": 257,
+      "changePct": -2.6515151515
+    },
+    {
+      "ticker": "DYT",
+      "name": "DISTY TECHNOLOGIES",
+      "price": 340.3,
+      "changePct": -2.2126436782
+    },
+    {
+      "ticker": "DHO",
+      "name": "DELTA HOLDING ",
+      "price": 45,
+      "changePct": -1.832460733
     }
   ],
   "bamRate": {
