@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16664.1246,
-    "changePct": -0.1188010368,
+    "value": 16185.9506,
+    "changePct": -2.8694816648,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -22,71 +22,72 @@
       16647.1387,
       16606.1759,
       16683.9453,
-      16664.1246
+      16664.1246,
+      16185.9506
     ]
   },
   "topGainers": [
     {
-      "ticker": "PRO",
-      "name": "PROMOPHARM",
-      "price": 1415,
-      "changePct": 5.8339566193
+      "ticker": "CTM",
+      "name": "CTM",
+      "price": 796.8,
+      "changePct": 1.3740458015
     },
     {
-      "ticker": "ZDJ",
-      "name": "ZELLIDJA",
-      "price": 265.7,
-      "changePct": 5.4155921444
+      "ticker": "RDS",
+      "name": "RESIDENCES DAR SAADA",
+      "price": 165,
+      "changePct": 1.226993865
     },
     {
-      "ticker": "NRJ",
-      "name": "JET ENERGY",
-      "price": 214,
-      "changePct": 4.3393466602
+      "ticker": "ARD",
+      "name": "ARADEI CAPITAL",
+      "price": 432,
+      "changePct": 0.6993006993
     },
     {
-      "ticker": "AGM",
-      "name": "AGMA",
-      "price": 6700,
-      "changePct": 3.0769230769
-    },
-    {
-      "ticker": "HPS",
-      "name": "HPS",
-      "price": 539,
-      "changePct": 2.6666666667
-    }
-  ],
-  "topLosers": [
-    {
-      "ticker": "INV",
-      "name": "INVOLYS",
-      "price": 110.95,
-      "changePct": -4.2709232097
-    },
-    {
-      "ticker": "IBC",
-      "name": "IB MAROC.COM",
-      "price": 46.61,
-      "changePct": -2.8958333333
-    },
-    {
-      "ticker": "LES",
-      "name": "LESIEUR CRISTAL",
-      "price": 257,
-      "changePct": -2.6515151515
+      "ticker": "NKL",
+      "name": "ENNAKL",
+      "price": 44.6,
+      "changePct": 0.1796945193
     },
     {
       "ticker": "DYT",
       "name": "DISTY TECHNOLOGIES",
-      "price": 340.3,
-      "changePct": -2.2126436782
+      "price": 340.7,
+      "changePct": 0.1175433441
+    }
+  ],
+  "topLosers": [
+    {
+      "ticker": "TMA",
+      "name": "TOTALENERGIES MARKETING MAROC",
+      "price": 1175,
+      "changePct": -8.9147286822
     },
     {
-      "ticker": "DHO",
-      "name": "DELTA HOLDING ",
-      "price": 45,
-      "changePct": -1.832460733
+      "ticker": "SAH",
+      "name": "SANLAM MAROC",
+      "price": 3200,
+      "changePct": -8.3094555874
+    },
+    {
+      "ticker": "CMA",
+      "name": "CIMENTS DU MAROC",
+      "price": 1250,
+      "changePct": -6.7164179104
+    },
+    {
+      "ticker": "TQM",
+      "name": "TAQA MOROCCO",
+      "price": 1488,
+      "changePct": -6.6499372647
+    },
+    {
+      "ticker": "LHM",
+      "name": "HOLCIM MAROC",
+      "price": 1500,
+      "changePct": -6.25
     }
   ],
   "bamRate": {
