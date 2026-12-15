@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-11",
-  "sessionStatus": "closed",
+  "asOf": "2026-12-15",
+  "sessionStatus": "open",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16185.9506,
-    "changePct": -2.8694816648,
+    "value": 16296.6887,
+    "changePct": -0.4574457744,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -23,71 +23,72 @@
       16606.1759,
       16683.9453,
       16664.1246,
-      16185.9506
+      16185.9506,
+      16296.6887
     ]
   },
   "topGainers": [
     {
+      "ticker": "GAZ",
+      "name": "AFRIQUIA GAZ",
+      "price": 3649,
+      "changePct": 3.8122332859
+    },
+    {
+      "ticker": "TMA",
+      "name": "TOTALENERGIES MARKETING MAROC",
+      "price": 1249,
+      "changePct": 2.8830313015
+    },
+    {
+      "ticker": "CRS",
+      "name": "CARTIER SAADA",
+      "price": 18,
+      "changePct": 2.7397260274
+    },
+    {
       "ticker": "CTM",
       "name": "CTM",
       "price": 796.8,
-      "changePct": 1.3740458015
+      "changePct": 2.2849807445
     },
     {
-      "ticker": "RDS",
-      "name": "RESIDENCES DAR SAADA",
-      "price": 165,
-      "changePct": 1.226993865
-    },
-    {
-      "ticker": "ARD",
-      "name": "ARADEI CAPITAL",
-      "price": 432,
-      "changePct": 0.6993006993
-    },
-    {
-      "ticker": "NKL",
-      "name": "ENNAKL",
-      "price": 44.6,
-      "changePct": 0.1796945193
-    },
-    {
-      "ticker": "DYT",
-      "name": "DISTY TECHNOLOGIES",
-      "price": 340.7,
-      "changePct": 0.1175433441
+      "ticker": "MDP",
+      "name": "MED PAPER",
+      "price": 21,
+      "changePct": 1.9417475728
     }
   ],
   "topLosers": [
     {
-      "ticker": "TMA",
-      "name": "TOTALENERGIES MARKETING MAROC",
-      "price": 1175,
-      "changePct": -8.9147286822
+      "ticker": "HPS",
+      "name": "HPS",
+      "price": 514,
+      "changePct": -4.0865833178
     },
     {
       "ticker": "SAH",
       "name": "SANLAM MAROC",
-      "price": 3200,
-      "changePct": -8.3094555874
+      "price": 3101,
+      "changePct": -3.3956386293
     },
     {
-      "ticker": "CMA",
-      "name": "CIMENTS DU MAROC",
-      "price": 1250,
-      "changePct": -6.7164179104
+      "ticker": "CMT",
+      "name": "MINIERE TOUISSIT",
+      "price": 3640,
+      "changePct": -3.1399680681
     },
     {
-      "ticker": "TQM",
-      "name": "TAQA MOROCCO",
-      "price": 1488,
-      "changePct": -6.6499372647
+      "ticker": "IBC",
+      "name": "IB MAROC.COM",
+      "price": 45.22,
+      "changePct": -2.9821926625
     },
     {
-      "ticker": "LHM",
-      "name": "HOLCIM MAROC",
-      "price": 1500,
-      "changePct": -6.25
+      "ticker": "SNA",
+      "name": "STOKVIS NORD AFRIQUE",
+      "price": 43,
+      "changePct": -2.6047565119
     }
   ],
   "bamRate": {
