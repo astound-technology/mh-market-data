@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16224.9939,
-    "changePct": -0.8953680817,
+    "value": 16119.5904,
+    "changePct": -0.6496366079,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -25,71 +25,72 @@
       16664.1246,
       16185.9506,
       16296.6887,
-      16224.9939
+      16224.9939,
+      16119.5904
     ]
   },
   "topGainers": [
     {
       "ticker": "OUL",
       "name": "OULMES",
-      "price": 1073,
-      "changePct": 5.9230009872
+      "price": 1136,
+      "changePct": 5.87138863
     },
     {
-      "ticker": "MIC",
-      "name": "MICRODATA",
-      "price": 755.9,
-      "changePct": 3.4062927497
+      "ticker": "PRO",
+      "name": "PROMOPHARM",
+      "price": 1465,
+      "changePct": 3.6067892504
     },
     {
-      "ticker": "TMA",
-      "name": "TOTALENERGIES MARKETING MAROC",
-      "price": 1250,
-      "changePct": 2.9654036244
-    },
-    {
-      "ticker": "SAH",
-      "name": "SANLAM MAROC",
-      "price": 3300,
-      "changePct": 2.8037383178
-    },
-    {
-      "ticker": "CRS",
-      "name": "CARTIER SAADA",
-      "price": 18,
-      "changePct": 2.7397260274
-    }
-  ],
-  "topLosers": [
-    {
-      "ticker": "S2M",
-      "name": "S.M MONETIQUE",
-      "price": 425.65,
-      "changePct": -6.2341667585
-    },
-    {
-      "ticker": "TQM",
-      "name": "TAQA MOROCCO",
-      "price": 1416,
-      "changePct": -5.0938337802
+      "ticker": "DHO",
+      "name": "DELTA HOLDING ",
+      "price": 43.95,
+      "changePct": 2.2093023256
     },
     {
       "ticker": "INV",
       "name": "INVOLYS",
-      "price": 100,
-      "changePct": -4.9429657795
+      "price": 102,
+      "changePct": 2
     },
     {
-      "ticker": "HPS",
-      "name": "HPS",
-      "price": 510.1,
-      "changePct": -4.8143310319
+      "ticker": "AFI",
+      "name": "AFRIC INDUSTRIES",
+      "price": 327,
+      "changePct": 1.222720941
+    }
+  ],
+  "topLosers": [
+    {
+      "ticker": "MNG",
+      "name": "MANAGEM",
+      "price": 1150,
+      "changePct": -4.1666666667
     },
     {
-      "ticker": "SNP",
-      "name": "SNEP",
-      "price": 230,
-      "changePct": -4.5643153527
+      "ticker": "ZDJ",
+      "name": "ZELLIDJA",
+      "price": 255,
+      "changePct": -3.7735849057
+    },
+    {
+      "ticker": "SNA",
+      "name": "STOKVIS NORD AFRIQUE",
+      "price": 41.5,
+      "changePct": -3.1505250875
+    },
+    {
+      "ticker": "COL",
+      "name": "COLORADO",
+      "price": 68.1,
+      "changePct": -2.7003857694
+    },
+    {
+      "ticker": "STR",
+      "name": "STROC INDUSTRIE",
+      "price": 123.9,
+      "changePct": -2.479338843
     }
   ],
   "bamRate": {
