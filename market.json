@@ -1,10 +1,10 @@
 {
   "asOf": "2026-12-15",
-  "sessionStatus": "open",
+  "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16296.6887,
-    "changePct": -0.4574457744,
+    "value": 16224.9939,
+    "changePct": -0.8953680817,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -24,71 +24,72 @@
       16683.9453,
       16664.1246,
       16185.9506,
-      16296.6887
+      16296.6887,
+      16224.9939
     ]
   },
   "topGainers": [
     {
-      "ticker": "GAZ",
-      "name": "AFRIQUIA GAZ",
-      "price": 3649,
-      "changePct": 3.8122332859
+      "ticker": "OUL",
+      "name": "OULMES",
+      "price": 1073,
+      "changePct": 5.9230009872
+    },
+    {
+      "ticker": "MIC",
+      "name": "MICRODATA",
+      "price": 755.9,
+      "changePct": 3.4062927497
     },
     {
       "ticker": "TMA",
       "name": "TOTALENERGIES MARKETING MAROC",
-      "price": 1249,
-      "changePct": 2.8830313015
+      "price": 1250,
+      "changePct": 2.9654036244
+    },
+    {
+      "ticker": "SAH",
+      "name": "SANLAM MAROC",
+      "price": 3300,
+      "changePct": 2.8037383178
     },
     {
       "ticker": "CRS",
       "name": "CARTIER SAADA",
       "price": 18,
       "changePct": 2.7397260274
-    },
-    {
-      "ticker": "CTM",
-      "name": "CTM",
-      "price": 796.8,
-      "changePct": 2.2849807445
-    },
-    {
-      "ticker": "MDP",
-      "name": "MED PAPER",
-      "price": 21,
-      "changePct": 1.9417475728
     }
   ],
   "topLosers": [
     {
+      "ticker": "S2M",
+      "name": "S.M MONETIQUE",
+      "price": 425.65,
+      "changePct": -6.2341667585
+    },
+    {
+      "ticker": "TQM",
+      "name": "TAQA MOROCCO",
+      "price": 1416,
+      "changePct": -5.0938337802
+    },
+    {
+      "ticker": "INV",
+      "name": "INVOLYS",
+      "price": 100,
+      "changePct": -4.9429657795
+    },
+    {
       "ticker": "HPS",
       "name": "HPS",
-      "price": 514,
-      "changePct": -4.0865833178
+      "price": 510.1,
+      "changePct": -4.8143310319
     },
     {
-      "ticker": "SAH",
-      "name": "SANLAM MAROC",
-      "price": 3101,
-      "changePct": -3.3956386293
-    },
-    {
-      "ticker": "CMT",
-      "name": "MINIERE TOUISSIT",
-      "price": 3640,
-      "changePct": -3.1399680681
-    },
-    {
-      "ticker": "IBC",
-      "name": "IB MAROC.COM",
-      "price": 45.22,
-      "changePct": -2.9821926625
-    },
-    {
-      "ticker": "SNA",
-      "name": "STOKVIS NORD AFRIQUE",
-      "price": 43,
-      "changePct": -2.6047565119
+      "ticker": "SNP",
+      "name": "SNEP",
+      "price": 230,
+      "changePct": -4.5643153527
     }
   ],
   "bamRate": {
