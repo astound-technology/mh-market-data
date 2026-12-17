@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16119.5904,
-    "changePct": -0.6496366079,
+    "value": 16166.2629,
+    "changePct": 0.2895389947,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -26,71 +26,72 @@
       16185.9506,
       16296.6887,
       16224.9939,
-      16119.5904
+      16119.5904,
+      16166.2629
     ]
   },
   "topGainers": [
     {
+      "ticker": "CMT",
+      "name": "MINIERE TOUISSIT",
+      "price": 3998,
+      "changePct": 7.7628032345
+    },
+    {
       "ticker": "OUL",
       "name": "OULMES",
-      "price": 1136,
-      "changePct": 5.87138863
+      "price": 1204,
+      "changePct": 5.985915493
     },
     {
-      "ticker": "PRO",
-      "name": "PROMOPHARM",
-      "price": 1465,
-      "changePct": 3.6067892504
-    },
-    {
-      "ticker": "DHO",
-      "name": "DELTA HOLDING ",
-      "price": 43.95,
-      "changePct": 2.2093023256
+      "ticker": "BAL",
+      "name": "BALIMA",
+      "price": 199,
+      "changePct": 4.7368421053
     },
     {
       "ticker": "INV",
       "name": "INVOLYS",
-      "price": 102,
-      "changePct": 2
-    },
-    {
-      "ticker": "AFI",
-      "name": "AFRIC INDUSTRIES",
-      "price": 327,
-      "changePct": 1.222720941
-    }
-  ],
-  "topLosers": [
-    {
-      "ticker": "MNG",
-      "name": "MANAGEM",
-      "price": 1150,
-      "changePct": -4.1666666667
-    },
-    {
-      "ticker": "ZDJ",
-      "name": "ZELLIDJA",
-      "price": 255,
-      "changePct": -3.7735849057
-    },
-    {
-      "ticker": "SNA",
-      "name": "STOKVIS NORD AFRIQUE",
-      "price": 41.5,
-      "changePct": -3.1505250875
+      "price": 106.7,
+      "changePct": 4.6078431373
     },
     {
       "ticker": "COL",
       "name": "COLORADO",
-      "price": 68.1,
-      "changePct": -2.7003857694
+      "price": 69.99,
+      "changePct": 2.7753303965
+    }
+  ],
+  "topLosers": [
+    {
+      "ticker": "REB",
+      "name": "REBAB COMPANY",
+      "price": 82.73,
+      "changePct": -5.9886363636
     },
     {
-      "ticker": "STR",
-      "name": "STROC INDUSTRIE",
-      "price": 123.9,
-      "changePct": -2.479338843
+      "ticker": "ZDJ",
+      "name": "ZELLIDJA",
+      "price": 240,
+      "changePct": -5.8823529412
+    },
+    {
+      "ticker": "CTM",
+      "name": "CTM",
+      "price": 752.1,
+      "changePct": -4.7974683544
+    },
+    {
+      "ticker": "MOX",
+      "name": "MAGHREB OXYGENE",
+      "price": 350,
+      "changePct": -4.319300164
+    },
+    {
+      "ticker": "S2M",
+      "name": "S.M MONETIQUE",
+      "price": 412,
+      "changePct": -3.2068600963
     }
   ],
   "bamRate": {
