@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16166.2629,
-    "changePct": 0.2895389947,
+    "value": 16153.3638,
+    "changePct": -0.0797902402,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -27,71 +27,72 @@
       16296.6887,
       16224.9939,
       16119.5904,
-      16166.2629
+      16166.2629,
+      16153.3638
     ]
   },
   "topGainers": [
     {
-      "ticker": "CMT",
-      "name": "MINIERE TOUISSIT",
-      "price": 3998,
-      "changePct": 7.7628032345
+      "ticker": "MDP",
+      "name": "MED PAPER",
+      "price": 21.83,
+      "changePct": 7.0098039216
+    },
+    {
+      "ticker": "SNP",
+      "name": "SNEP",
+      "price": 240,
+      "changePct": 6.9995541685
     },
     {
       "ticker": "OUL",
       "name": "OULMES",
-      "price": 1204,
-      "changePct": 5.985915493
+      "price": 1275,
+      "changePct": 5.8970099668
     },
     {
-      "ticker": "BAL",
-      "name": "BALIMA",
-      "price": 199,
-      "changePct": 4.7368421053
-    },
-    {
-      "ticker": "INV",
-      "name": "INVOLYS",
-      "price": 106.7,
-      "changePct": 4.6078431373
-    },
-    {
-      "ticker": "COL",
-      "name": "COLORADO",
-      "price": 69.99,
-      "changePct": 2.7753303965
-    }
-  ],
-  "topLosers": [
-    {
-      "ticker": "REB",
-      "name": "REBAB COMPANY",
-      "price": 82.73,
-      "changePct": -5.9886363636
+      "ticker": "GTM",
+      "name": "SGTM",
+      "price": 564,
+      "changePct": 4.6382189239
     },
     {
       "ticker": "ZDJ",
       "name": "ZELLIDJA",
-      "price": 240,
-      "changePct": -5.8823529412
+      "price": 250,
+      "changePct": 4.1666666667
+    }
+  ],
+  "topLosers": [
+    {
+      "ticker": "SMI",
+      "name": "SMI",
+      "price": 3125,
+      "changePct": -9.9942396313
     },
     {
-      "ticker": "CTM",
-      "name": "CTM",
-      "price": 752.1,
-      "changePct": -4.7974683544
+      "ticker": "INV",
+      "name": "INVOLYS",
+      "price": 99.99,
+      "changePct": -6.2886597938
     },
     {
-      "ticker": "MOX",
-      "name": "MAGHREB OXYGENE",
-      "price": 350,
-      "changePct": -4.319300164
+      "ticker": "SBM",
+      "name": "SOCIETE DES BOISSONS DU MAROC",
+      "price": 1856,
+      "changePct": -4.3791859866
     },
     {
-      "ticker": "S2M",
-      "name": "S.M MONETIQUE",
-      "price": 412,
-      "changePct": -3.2068600963
+      "ticker": "DHO",
+      "name": "DELTA HOLDING ",
+      "price": 43,
+      "changePct": -3.9749888343
+    },
+    {
+      "ticker": "TMA",
+      "name": "TOTALENERGIES MARKETING MAROC",
+      "price": 1186,
+      "changePct": -3.5772357724
     }
   ],
   "bamRate": {
