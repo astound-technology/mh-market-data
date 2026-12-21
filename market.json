@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-21",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16153.3638,
-    "changePct": -0.0797902402,
+    "value": 16162.5434,
+    "changePct": 0.0568277921,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -28,71 +28,72 @@
       16224.9939,
       16119.5904,
       16166.2629,
-      16153.3638
+      16153.3638,
+      16162.5434
     ]
   },
   "topGainers": [
     {
-      "ticker": "MDP",
-      "name": "MED PAPER",
-      "price": 21.83,
-      "changePct": 7.0098039216
-    },
-    {
-      "ticker": "SNP",
-      "name": "SNEP",
-      "price": 240,
-      "changePct": 6.9995541685
-    },
-    {
-      "ticker": "OUL",
-      "name": "OULMES",
-      "price": 1275,
-      "changePct": 5.8970099668
-    },
-    {
-      "ticker": "GTM",
-      "name": "SGTM",
-      "price": 564,
-      "changePct": 4.6382189239
-    },
-    {
-      "ticker": "ZDJ",
-      "name": "ZELLIDJA",
-      "price": 250,
-      "changePct": 4.1666666667
-    }
-  ],
-  "topLosers": [
-    {
-      "ticker": "SMI",
-      "name": "SMI",
-      "price": 3125,
-      "changePct": -9.9942396313
+      "ticker": "S2M",
+      "name": "S.M MONETIQUE",
+      "price": 438.95,
+      "changePct": 9.3683817117
     },
     {
       "ticker": "INV",
       "name": "INVOLYS",
-      "price": 99.99,
-      "changePct": -6.2886597938
+      "price": 106.7,
+      "changePct": 6.7106710671
     },
     {
       "ticker": "SBM",
       "name": "SOCIETE DES BOISSONS DU MAROC",
-      "price": 1856,
-      "changePct": -4.3791859866
+      "price": 1929,
+      "changePct": 3.9331896552
     },
     {
-      "ticker": "DHO",
-      "name": "DELTA HOLDING ",
-      "price": 43,
-      "changePct": -3.9749888343
+      "ticker": "CDM",
+      "name": "CDM",
+      "price": 940,
+      "changePct": 3.8674033149
     },
     {
-      "ticker": "TMA",
-      "name": "TOTALENERGIES MARKETING MAROC",
-      "price": 1186,
-      "changePct": -3.5772357724
+      "ticker": "SNP",
+      "name": "SNEP",
+      "price": 248.95,
+      "changePct": 3.7291666667
+    }
+  ],
+  "topLosers": [
+    {
+      "ticker": "MDP",
+      "name": "MED PAPER",
+      "price": 20.34,
+      "changePct": -6.8254695373
+    },
+    {
+      "ticker": "REB",
+      "name": "REBAB COMPANY",
+      "price": 78.03,
+      "changePct": -5.9879518072
+    },
+    {
+      "ticker": "PRO",
+      "name": "PROMOPHARM",
+      "price": 1378,
+      "changePct": -5.9385665529
+    },
+    {
+      "ticker": "OUL",
+      "name": "OULMES",
+      "price": 1200,
+      "changePct": -5.8823529412
+    },
+    {
+      "ticker": "MLE",
+      "name": "MAROC LEASING",
+      "price": 336.1,
+      "changePct": -5.5898876404
     }
   ],
   "bamRate": {
