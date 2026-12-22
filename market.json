@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16162.5434,
-    "changePct": 0.0568277921,
+    "value": 16123.4491,
+    "changePct": -0.2418821038,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -29,71 +29,72 @@
       16119.5904,
       16166.2629,
       16153.3638,
-      16162.5434
+      16162.5434,
+      16123.4491
     ]
   },
   "topGainers": [
     {
-      "ticker": "S2M",
-      "name": "S.M MONETIQUE",
-      "price": 438.95,
-      "changePct": 9.3683817117
-    },
-    {
-      "ticker": "INV",
-      "name": "INVOLYS",
-      "price": 106.7,
-      "changePct": 6.7106710671
-    },
-    {
-      "ticker": "SBM",
-      "name": "SOCIETE DES BOISSONS DU MAROC",
-      "price": 1929,
-      "changePct": 3.9331896552
-    },
-    {
-      "ticker": "CDM",
-      "name": "CDM",
-      "price": 940,
-      "changePct": 3.8674033149
-    },
-    {
-      "ticker": "SNP",
-      "name": "SNEP",
-      "price": 248.95,
-      "changePct": 3.7291666667
-    }
-  ],
-  "topLosers": [
-    {
-      "ticker": "MDP",
-      "name": "MED PAPER",
-      "price": 20.34,
-      "changePct": -6.8254695373
-    },
-    {
-      "ticker": "REB",
-      "name": "REBAB COMPANY",
-      "price": 78.03,
-      "changePct": -5.9879518072
+      "ticker": "IAM",
+      "name": "ITISSALAT AL-MAGHRIB",
+      "price": 91.01,
+      "changePct": 4.0114285714
     },
     {
       "ticker": "PRO",
       "name": "PROMOPHARM",
-      "price": 1378,
-      "changePct": -5.9385665529
+      "price": 1420,
+      "changePct": 3.0478955007
     },
     {
-      "ticker": "OUL",
-      "name": "OULMES",
+      "ticker": "MIC",
+      "name": "MICRODATA",
+      "price": 749.9,
+      "changePct": 2.7260273973
+    },
+    {
+      "ticker": "REB",
+      "name": "REBAB COMPANY",
+      "price": 80,
+      "changePct": 2.5246699987
+    },
+    {
+      "ticker": "MUT",
+      "name": "MUTANDIS SCA",
+      "price": 225,
+      "changePct": 2.2727272727
+    }
+  ],
+  "topLosers": [
+    {
+      "ticker": "M2M",
+      "name": "M2M Group",
+      "price": 329.05,
+      "changePct": -9.8986856517
+    },
+    {
+      "ticker": "INV",
+      "name": "INVOLYS",
+      "price": 99,
+      "changePct": -7.2164948454
+    },
+    {
+      "ticker": "AFM",
+      "name": "AFMA",
       "price": 1200,
-      "changePct": -5.8823529412
+      "changePct": -3.1476997579
     },
     {
-      "ticker": "MLE",
-      "name": "MAROC LEASING",
-      "price": 336.1,
-      "changePct": -5.5898876404
+      "ticker": "NKL",
+      "name": "ENNAKL",
+      "price": 43.63,
+      "changePct": -3.0228939764
+    },
+    {
+      "ticker": "CRS",
+      "name": "CARTIER SAADA",
+      "price": 17.5,
+      "changePct": -2.2346368715
     }
   ],
   "bamRate": {
