@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16112.8576,
-    "changePct": -0.065690039,
+    "value": 16184.6038,
+    "changePct": 0.4452729726,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -31,71 +31,72 @@
       16153.3638,
       16162.5434,
       16123.4491,
-      16112.8576
+      16112.8576,
+      16184.6038
     ]
   },
   "topGainers": [
     {
+      "ticker": "WTC",
+      "name": "WATEC",
+      "price": 281,
+      "changePct": 10.1960784314
+    },
+    {
+      "ticker": "LES",
+      "name": "LESIEUR CRISTAL",
+      "price": 274.95,
+      "changePct": 9.98
+    },
+    {
+      "ticker": "CIH",
+      "name": "CIH",
+      "price": 334,
+      "changePct": 9.4723041626
+    },
+    {
+      "ticker": "T2S",
+      "name": "T2S GROUP HOLDING",
+      "price": 202.5,
+      "changePct": 6.5228826933
+    },
+    {
       "ticker": "REB",
       "name": "REBAB COMPANY",
-      "price": 84.79,
-      "changePct": 5.9875
-    },
-    {
-      "ticker": "IBC",
-      "name": "IB MAROC.COM",
-      "price": 47.51,
-      "changePct": 5.5777777778
-    },
-    {
-      "ticker": "JET",
-      "name": "JET CONTRACTORS",
-      "price": 1370,
-      "changePct": 3.7093111279
-    },
-    {
-      "ticker": "BCP",
-      "name": "BCP",
-      "price": 247.8,
-      "changePct": 3.2284940637
-    },
-    {
-      "ticker": "GAZ",
-      "name": "AFRIQUIA GAZ",
-      "price": 3640,
-      "changePct": 3.0577576444
+      "price": 89.87,
+      "changePct": 5.9912725557
     }
   ],
   "topLosers": [
     {
-      "ticker": "S2M",
-      "name": "S.M MONETIQUE",
-      "price": 405,
-      "changePct": -7.7343661009
+      "ticker": "ATH",
+      "name": "AUTO HALL",
+      "price": 55,
+      "changePct": -3.5087719298
     },
     {
-      "ticker": "MOX",
-      "name": "MAGHREB OXYGENE",
-      "price": 328,
-      "changePct": -7.70962296
+      "ticker": "STR",
+      "name": "STROC INDUSTRIE",
+      "price": 120,
+      "changePct": -3.2258064516
     },
     {
-      "ticker": "CMT",
-      "name": "MINIERE TOUISSIT",
-      "price": 3700,
-      "changePct": -6.9182389937
+      "ticker": "TMA",
+      "name": "TOTALENERGIES MARKETING MAROC",
+      "price": 1150,
+      "changePct": -2.5423728814
     },
     {
-      "ticker": "SNP",
-      "name": "SNEP",
-      "price": 231.5,
-      "changePct": -6.6155707947
+      "ticker": "NKL",
+      "name": "ENNAKL",
+      "price": 43.85,
+      "changePct": -2.0768200089
     },
     {
-      "ticker": "OUL",
-      "name": "OULMES",
-      "price": 1129,
-      "changePct": -5.9166666667
+      "ticker": "ALM",
+      "name": "ALUMINIUM DU MAROC",
+      "price": 1790,
+      "changePct": -1.6483516484
     }
   ],
   "bamRate": {
