@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16184.6038,
-    "changePct": 0.4452729726,
+    "value": 16147.2706,
+    "changePct": -0.2306710777,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -32,71 +32,72 @@
       16162.5434,
       16123.4491,
       16112.8576,
-      16184.6038
+      16184.6038,
+      16147.2706
     ]
   },
   "topGainers": [
     {
-      "ticker": "WTC",
-      "name": "WATEC",
-      "price": 281,
-      "changePct": 10.1960784314
+      "ticker": "S2M",
+      "name": "S.M MONETIQUE",
+      "price": 437.75,
+      "changePct": 8.0864197531
     },
     {
-      "ticker": "LES",
-      "name": "LESIEUR CRISTAL",
-      "price": 274.95,
-      "changePct": 9.98
+      "ticker": "GTM",
+      "name": "SGTM",
+      "price": 560,
+      "changePct": 5.6603773585
     },
     {
-      "ticker": "CIH",
-      "name": "CIH",
-      "price": 334,
-      "changePct": 9.4723041626
+      "ticker": "SNA",
+      "name": "STOKVIS NORD AFRIQUE",
+      "price": 43.4,
+      "changePct": 4.578313253
     },
     {
-      "ticker": "T2S",
-      "name": "T2S GROUP HOLDING",
-      "price": 202.5,
-      "changePct": 6.5228826933
+      "ticker": "AFM",
+      "name": "AFMA",
+      "price": 1250,
+      "changePct": 4.1666666667
     },
     {
-      "ticker": "REB",
-      "name": "REBAB COMPANY",
-      "price": 89.87,
-      "changePct": 5.9912725557
+      "ticker": "ATL",
+      "name": "ATLANTASANAD",
+      "price": 112,
+      "changePct": 3.7037037037
     }
   ],
   "topLosers": [
     {
-      "ticker": "ATH",
-      "name": "AUTO HALL",
-      "price": 55,
-      "changePct": -3.5087719298
+      "ticker": "LES",
+      "name": "LESIEUR CRISTAL",
+      "price": 250,
+      "changePct": -9.0743771595
     },
     {
-      "ticker": "STR",
-      "name": "STROC INDUSTRIE",
-      "price": 120,
-      "changePct": -3.2258064516
+      "ticker": "CIH",
+      "name": "CIH",
+      "price": 308,
+      "changePct": -7.7844311377
     },
     {
-      "ticker": "TMA",
-      "name": "TOTALENERGIES MARKETING MAROC",
-      "price": 1150,
-      "changePct": -2.5423728814
+      "ticker": "CMG",
+      "name": "CMGP GROUP",
+      "price": 227,
+      "changePct": -5.4166666667
     },
     {
-      "ticker": "NKL",
-      "name": "ENNAKL",
-      "price": 43.85,
-      "changePct": -2.0768200089
+      "ticker": "SBM",
+      "name": "SOCIETE DES BOISSONS DU MAROC",
+      "price": 1800,
+      "changePct": -5.2132701422
     },
     {
-      "ticker": "ALM",
-      "name": "ALUMINIUM DU MAROC",
-      "price": 1790,
-      "changePct": -1.6483516484
+      "ticker": "IAM",
+      "name": "ITISSALAT AL-MAGHRIB",
+      "price": 87,
+      "changePct": -3.9735099338
     }
   ],
   "bamRate": {
