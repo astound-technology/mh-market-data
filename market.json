@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16197.2861,
-    "changePct": 0.3097458465,
+    "value": 16238.9846,
+    "changePct": 0.2574412759,
     "sparkline": [
       17239.5269,
       17234.7994,
@@ -34,71 +34,72 @@
       16112.8576,
       16184.6038,
       16147.2706,
-      16197.2861
+      16197.2861,
+      16238.9846
     ]
   },
   "topGainers": [
     {
-      "ticker": "SBM",
-      "name": "SOCIETE DES BOISSONS DU MAROC",
-      "price": 1899,
-      "changePct": 5.5
+      "ticker": "CMT",
+      "name": "MINIERE TOUISSIT",
+      "price": 4000,
+      "changePct": 6.100795756
     },
     {
-      "ticker": "MDP",
-      "name": "MED PAPER",
-      "price": 20.95,
-      "changePct": 4.6453546454
+      "ticker": "SLF",
+      "name": "SALAFIN",
+      "price": 430,
+      "changePct": 4.6228710462
     },
     {
-      "ticker": "SID",
-      "name": "SONASID",
-      "price": 1795,
-      "changePct": 3.7572254335
-    },
-    {
-      "ticker": "CMG",
-      "name": "CMGP GROUP",
-      "price": 234.95,
-      "changePct": 3.5022026432
-    },
-    {
-      "ticker": "IAM",
-      "name": "ITISSALAT AL-MAGHRIB",
-      "price": 90,
-      "changePct": 3.4482758621
-    }
-  ],
-  "topLosers": [
-    {
-      "ticker": "IBC",
-      "name": "IB MAROC.COM",
-      "price": 45.6,
-      "changePct": -7.5050709939
-    },
-    {
-      "ticker": "OUL",
-      "name": "OULMES",
-      "price": 1062,
-      "changePct": -5.9344552702
+      "ticker": "LES",
+      "name": "LESIEUR CRISTAL",
+      "price": 265,
+      "changePct": 3.9215686275
     },
     {
       "ticker": "INV",
       "name": "INVOLYS",
-      "price": 96.5,
-      "changePct": -3.5
+      "price": 100,
+      "changePct": 3.6269430052
     },
     {
-      "ticker": "DHO",
-      "name": "DELTA HOLDING ",
-      "price": 39.65,
-      "changePct": -3.2926829268
+      "ticker": "SMI",
+      "name": "SMI",
+      "price": 3098,
+      "changePct": 2.9235880399
+    }
+  ],
+  "topLosers": [
+    {
+      "ticker": "STR",
+      "name": "STROC INDUSTRIE",
+      "price": 120,
+      "changePct": -3.9615846339
     },
     {
-      "ticker": "RIS",
-      "name": "RISMA",
-      "price": 292.2,
-      "changePct": -2.6
+      "ticker": "SNA",
+      "name": "STOKVIS NORD AFRIQUE",
+      "price": 42.36,
+      "changePct": -2.7994492887
+    },
+    {
+      "ticker": "SID",
+      "name": "SONASID",
+      "price": 1745,
+      "changePct": -2.7855153203
+    },
+    {
+      "ticker": "MOX",
+      "name": "MAGHREB OXYGENE",
+      "price": 315.1,
+      "changePct": -2.1732381248
+    },
+    {
+      "ticker": "SNP",
+      "name": "SNEP",
+      "price": 231.05,
+      "changePct": -1.6808510638
     }
   ],
   "bamRate": {
