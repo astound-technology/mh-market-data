@@ -1,12 +1,11 @@
 {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16238.9846,
-    "changePct": 0.2574412759,
+    "value": 16310.7237,
+    "changePct": 0.4417708482,
     "sparkline": [
-      17239.5269,
       17234.7994,
       16997.8867,
       16974.4362,
@@ -35,71 +34,72 @@
       16184.6038,
       16147.2706,
       16197.2861,
-      16238.9846
+      16238.9846,
+      16310.7237
     ]
   },
   "topGainers": [
     {
-      "ticker": "CMT",
-      "name": "MINIERE TOUISSIT",
-      "price": 4000,
-      "changePct": 6.100795756
+      "ticker": "MOX",
+      "name": "MAGHREB OXYGENE",
+      "price": 344.9,
+      "changePct": 9.4573151381
     },
     {
-      "ticker": "SLF",
-      "name": "SALAFIN",
-      "price": 430,
-      "changePct": 4.6228710462
+      "ticker": "FBR",
+      "name": "FENIE BROSSETTE",
+      "price": 299,
+      "changePct": 7.6120208746
     },
     {
-      "ticker": "LES",
-      "name": "LESIEUR CRISTAL",
-      "price": 265,
-      "changePct": 3.9215686275
+      "ticker": "CSR",
+      "name": "COSUMAR",
+      "price": 172,
+      "changePct": 4.2424242424
     },
     {
-      "ticker": "INV",
-      "name": "INVOLYS",
-      "price": 100,
-      "changePct": 3.6269430052
+      "ticker": "WAA",
+      "name": "WAFA ASSURANCE",
+      "price": 5078,
+      "changePct": 2.9811397282
     },
     {
-      "ticker": "SMI",
-      "name": "SMI",
-      "price": 3098,
-      "changePct": 2.9235880399
+      "ticker": "DHO",
+      "name": "DELTA HOLDING ",
+      "price": 40.95,
+      "changePct": 2.40060015
     }
   ],
   "topLosers": [
     {
-      "ticker": "STR",
-      "name": "STROC INDUSTRIE",
-      "price": 120,
-      "changePct": -3.9615846339
+      "ticker": "REB",
+      "name": "REBAB COMPANY",
+      "price": 85,
+      "changePct": -5.4189384667
     },
     {
-      "ticker": "SNA",
-      "name": "STOKVIS NORD AFRIQUE",
-      "price": 42.36,
-      "changePct": -2.7994492887
+      "ticker": "SBM",
+      "name": "SOCIETE DES BOISSONS DU MAROC",
+      "price": 1820,
+      "changePct": -4.2105263158
     },
     {
-      "ticker": "SID",
-      "name": "SONASID",
-      "price": 1745,
-      "changePct": -2.7855153203
+      "ticker": "SLF",
+      "name": "SALAFIN",
+      "price": 415,
+      "changePct": -3.488372093
     },
     {
-      "ticker": "MOX",
-      "name": "MAGHREB OXYGENE",
-      "price": 315.1,
-      "changePct": -2.1732381248
+      "ticker": "WTC",
+      "name": "WATEC",
+      "price": 260.85,
+      "changePct": -3.3888888889
     },
     {
-      "ticker": "SNP",
-      "name": "SNEP",
-      "price": 231.05,
-      "changePct": -1.6808510638
+      "ticker": "SMI",
+      "name": "SMI",
+      "price": 3005,
+      "changePct": -3.0019367334
     }
   ],
   "bamRate": {
