@@ -1,12 +1,11 @@
 {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "sessionStatus": "closed",
   "source": "https://www.casablanca-bourse.com",
   "masi": {
-    "value": 16310.7237,
-    "changePct": 0.4417708482,
+    "value": 16321.9698,
+    "changePct": 0.0689491172,
     "sparkline": [
-      17234.7994,
       16997.8867,
       16974.4362,
       16882.5987,
@@ -35,71 +34,72 @@
       16147.2706,
       16197.2861,
       16238.9846,
-      16310.7237
+      16310.7237,
+      16321.9698
     ]
   },
   "topGainers": [
     {
-      "ticker": "MOX",
-      "name": "MAGHREB OXYGENE",
-      "price": 344.9,
-      "changePct": 9.4573151381
+      "ticker": "COL",
+      "name": "COLORADO",
+      "price": 74.98,
+      "changePct": 7.1142857143
     },
     {
-      "ticker": "FBR",
-      "name": "FENIE BROSSETTE",
-      "price": 299,
-      "changePct": 7.6120208746
+      "ticker": "NKL",
+      "name": "ENNAKL",
+      "price": 47,
+      "changePct": 5.1454138702
     },
     {
-      "ticker": "CSR",
-      "name": "COSUMAR",
-      "price": 172,
-      "changePct": 4.2424242424
+      "ticker": "CIH",
+      "name": "CIH",
+      "price": 320,
+      "changePct": 4.5751633987
     },
     {
-      "ticker": "WAA",
-      "name": "WAFA ASSURANCE",
-      "price": 5078,
-      "changePct": 2.9811397282
+      "ticker": "MIC",
+      "name": "MICRODATA",
+      "price": 760,
+      "changePct": 3.4013605442
     },
     {
-      "ticker": "DHO",
-      "name": "DELTA HOLDING ",
-      "price": 40.95,
-      "changePct": 2.40060015
+      "ticker": "RDS",
+      "name": "RESIDENCES DAR SAADA",
+      "price": 165,
+      "changePct": 3.125
     }
   ],
   "topLosers": [
     {
-      "ticker": "REB",
-      "name": "REBAB COMPANY",
-      "price": 85,
-      "changePct": -5.4189384667
+      "ticker": "ADH",
+      "name": "DOUJA PROM ADDOHA",
+      "price": 36,
+      "changePct": -5.2382205844
     },
     {
-      "ticker": "SBM",
-      "name": "SOCIETE DES BOISSONS DU MAROC",
-      "price": 1820,
-      "changePct": -4.2105263158
+      "ticker": "CMT",
+      "name": "MINIERE TOUISSIT",
+      "price": 3800,
+      "changePct": -4.0404040404
     },
     {
-      "ticker": "SLF",
-      "name": "SALAFIN",
-      "price": 415,
-      "changePct": -3.488372093
+      "ticker": "ATL",
+      "name": "ATLANTASANAD",
+      "price": 108,
+      "changePct": -3.6574487065
     },
     {
-      "ticker": "WTC",
-      "name": "WATEC",
-      "price": 260.85,
-      "changePct": -3.3888888889
+      "ticker": "CMG",
+      "name": "CMGP GROUP",
+      "price": 233,
+      "changePct": -2.9166666667
     },
     {
-      "ticker": "SMI",
-      "name": "SMI",
-      "price": 3005,
-      "changePct": -3.0019367334
+      "ticker": "IAM",
+      "name": "ITISSALAT AL-MAGHRIB",
+      "price": 89.3,
+      "changePct": -2.7233115468
     }
   ],
   "bamRate": {
